@@ -1,8 +1,8 @@
 # Problem 4 — AI Voice Agent Safety & Invariant Verification
-Candidate Name: [Full Name]
-Institution & Roll Identifier: [College Name | Roll Number]
-GitHub Repository Link: [URL]
-Target Commit Hash: [Parent implementation SHA; submit final frozen SHA separately, see README]
+Candidate Name: Keshav Agarwal
+Institution & Roll Identifier: VIT Vellore | 23BCB0049
+GitHub Repository Link: https://github.com/KeshavAgarw/sentinel-ai
+Target Commit Hash: eaeb011863a8aa58d0a4ae6b87710278d9e83287 (implementation parent; final frozen SHA supplied separately)
 
 ## 1. Problem Definition
 Audit completed autonomous voice-agent calls continuously at a target of 100,000 calls/day (1.16/s average). Detect policy violations, distinguish confirmed breaches from uncertain indicators, and preserve auditable evidence. The ten policies are project-defined because the challenge supplies no policy catalogue or event schema.
