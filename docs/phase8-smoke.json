@@ -1,0 +1,191 @@
+{
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "logical_cpus": 5
+  },
+  "runs": [
+    {
+      "counts": {
+        "stored": 50
+      },
+      "elapsed_seconds": 0.1000637969999616,
+      "stored_per_second": 499.68121837330625,
+      "latency_samples": 50,
+      "mean_ms": 7.491594839996196,
+      "p50_ms_upper_bucket": 6,
+      "p99_ms_upper_bucket": 22,
+      "p95_ms_upper_bucket": 22,
+      "max_ms": 21.462016999976186,
+      "database_verdicts": {
+        "FAIL": 18,
+        "PASS": 25,
+        "REVIEW": 7
+      },
+      "integrity": "ok",
+      "workers": 1,
+      "model_init_seconds": 0.0959288070000639,
+      "wall_seconds": 0.20535595400008333,
+      "cpu_seconds": 0.7880315040000001,
+      "peak_rss_mib": 162.3125,
+      "database_bytes": 36864,
+      "name": "sweep-1"
+    },
+    {
+      "counts": {
+        "stored": 50
+      },
+      "elapsed_seconds": 0.10076018300003398,
+      "stored_per_second": 496.22776092003664,
+      "latency_samples": 50,
+      "mean_ms": 15.009527519985113,
+      "p50_ms_upper_bucket": 14,
+      "p99_ms_upper_bucket": 26,
+      "p95_ms_upper_bucket": 23,
+      "max_ms": 25.32021700005771,
+      "database_verdicts": {
+        "FAIL": 18,
+        "PASS": 25,
+        "REVIEW": 7
+      },
+      "integrity": "ok",
+      "workers": 2,
+      "model_init_seconds": 0.10670727900003385,
+      "wall_seconds": 0.213309320999997,
+      "cpu_seconds": 0.785785857,
+      "peak_rss_mib": 162.796875,
+      "database_bytes": 36864,
+      "name": "sweep-2"
+    },
+    {
+      "counts": {
+        "stored": 50
+      },
+      "elapsed_seconds": 0.12911403500004326,
+      "stored_per_second": 387.254569187488,
+      "latency_samples": 50,
+      "mean_ms": 35.63331843999549,
+      "p50_ms_upper_bucket": 31,
+      "p99_ms_upper_bucket": 67,
+      "p95_ms_upper_bucket": 63,
+      "max_ms": 66.15680300001259,
+      "database_verdicts": {
+        "FAIL": 18,
+        "PASS": 25,
+        "REVIEW": 7
+      },
+      "integrity": "ok",
+      "workers": 4,
+      "model_init_seconds": 0.11258807100000467,
+      "wall_seconds": 0.25246662899996863,
+      "cpu_seconds": 0.8352335419999997,
+      "peak_rss_mib": 163.7890625,
+      "database_bytes": 36864,
+      "name": "sweep-4"
+    },
+    {
+      "counts": {
+        "stored": 50
+      },
+      "elapsed_seconds": 0.09222451200002979,
+      "stored_per_second": 542.1552135725462,
+      "latency_samples": 50,
+      "mean_ms": 41.11824486000387,
+      "p50_ms_upper_bucket": 44,
+      "p99_ms_upper_bucket": 56,
+      "p95_ms_upper_bucket": 55,
+      "max_ms": 55.812111000022924,
+      "database_verdicts": {
+        "FAIL": 18,
+        "PASS": 25,
+        "REVIEW": 7
+      },
+      "integrity": "ok",
+      "workers": 8,
+      "model_init_seconds": 0.1558825600000091,
+      "wall_seconds": 0.25727755399998387,
+      "cpu_seconds": 0.9276840220000002,
+      "peak_rss_mib": 164.78515625,
+      "database_bytes": 36864,
+      "name": "sweep-8"
+    },
+    {
+      "counts": {
+        "stored": 100
+      },
+      "elapsed_seconds": 0.20856342199999744,
+      "stored_per_second": 479.47046054893184,
+      "latency_samples": 100,
+      "mean_ms": 55.61694729000578,
+      "p50_ms_upper_bucket": 56,
+      "p99_ms_upper_bucket": 78,
+      "p95_ms_upper_bucket": 76,
+      "max_ms": 78.08174299998427,
+      "database_verdicts": {
+        "FAIL": 46,
+        "PASS": 39,
+        "REVIEW": 15
+      },
+      "integrity": "ok",
+      "workers": 8,
+      "model_init_seconds": 0.09876011199992263,
+      "wall_seconds": 0.3140627059999588,
+      "cpu_seconds": 0.8099851580000004,
+      "peak_rss_mib": 164.26953125,
+      "database_bytes": 65536,
+      "name": "full"
+    },
+    {
+      "counts": {
+        "duplicate": 100
+      },
+      "elapsed_seconds": 0.0037198910000597607,
+      "stored_per_second": 0.0,
+      "latency_samples": 100,
+      "mean_ms": 0.007772490005208965,
+      "p50_ms_upper_bucket": 1,
+      "p99_ms_upper_bucket": 1,
+      "p95_ms_upper_bucket": 1,
+      "max_ms": 0.18818900002770533,
+      "database_verdicts": {
+        "FAIL": 46,
+        "PASS": 39,
+        "REVIEW": 15
+      },
+      "integrity": "ok",
+      "workers": 8,
+      "model_init_seconds": 0.11710833999995884,
+      "wall_seconds": 0.12308958799997072,
+      "cpu_seconds": 0.5084227029999999,
+      "peak_rss_mib": 161.63671875,
+      "database_bytes": 65536,
+      "name": "replay"
+    },
+    {
+      "counts": {
+        "invalid": 10,
+        "stored": 90
+      },
+      "elapsed_seconds": 2.1206670870000153,
+      "stored_per_second": 42.43947602700704,
+      "latency_samples": 90,
+      "mean_ms": 653.6855791222227,
+      "p50_ms_upper_bucket": 734,
+      "p99_ms_upper_bucket": 912,
+      "p95_ms_upper_bucket": 879,
+      "max_ms": 911.0629809999864,
+      "database_verdicts": {
+        "PASS": 90
+      },
+      "integrity": "ok",
+      "workers": 8,
+      "model_init_seconds": 0.10593503500001589,
+      "wall_seconds": 2.2391370770000094,
+      "cpu_seconds": 2.9445066229999997,
+      "peak_rss_mib": 167.15234375,
+      "database_bytes": 32768,
+      "name": "long-mixed"
+    }
+  ],
+  "selected_workers": 8
+}

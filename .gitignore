@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+*.db
+*.db-wal
+*.db-shm
+*.jsonl
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+benchmark.json
+benchmark_smoke.json
+benchmark-report.md
+
+.venv-release/

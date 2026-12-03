@@ -1,0 +1,248 @@
+{
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "logical_cpus": 5
+  },
+  "runs": [
+    {
+      "counts": {
+        "stored": 1000
+      },
+      "elapsed_seconds": 1.3691439290000744,
+      "stored_per_second": 730.383401495509,
+      "latency_samples": 1000,
+      "mean_ms": 5.3960542650038406,
+      "p50_ms_upper_bucket": 6,
+      "p99_ms_upper_bucket": 9,
+      "p95_ms_upper_bucket": 7,
+      "max_ms": 22.503906000110874,
+      "database_verdicts": {
+        "FAIL": 396,
+        "PASS": 397,
+        "REVIEW": 207
+      },
+      "integrity": "ok",
+      "workers": 1,
+      "model_init_seconds": 0.09123201600004904,
+      "wall_seconds": 1.467381848000059,
+      "cpu_seconds": 1.845470471,
+      "peak_rss_mib": 162.65625,
+      "database_bytes": 536576,
+      "name": "sweep-1"
+    },
+    {
+      "counts": {
+        "stored": 1000
+      },
+      "elapsed_seconds": 1.852376103000097,
+      "stored_per_second": 539.8471716302139,
+      "latency_samples": 1000,
+      "mean_ms": 14.702718748997995,
+      "p50_ms_upper_bucket": 13,
+      "p99_ms_upper_bucket": 54,
+      "p95_ms_upper_bucket": 20,
+      "max_ms": 100.83006099966951,
+      "database_verdicts": {
+        "FAIL": 396,
+        "PASS": 397,
+        "REVIEW": 207
+      },
+      "integrity": "ok",
+      "workers": 2,
+      "model_init_seconds": 0.09998146500038274,
+      "wall_seconds": 1.9725575510001363,
+      "cpu_seconds": 2.0924138569999995,
+      "peak_rss_mib": 164.00390625,
+      "database_bytes": 536576,
+      "name": "sweep-2"
+    },
+    {
+      "counts": {
+        "stored": 1000
+      },
+      "elapsed_seconds": 2.0502326910000193,
+      "stored_per_second": 487.74951467203516,
+      "latency_samples": 1000,
+      "mean_ms": 32.52367563200869,
+      "p50_ms_upper_bucket": 30,
+      "p99_ms_upper_bucket": 57,
+      "p95_ms_upper_bucket": 52,
+      "max_ms": 58.76305099991441,
+      "database_verdicts": {
+        "FAIL": 396,
+        "PASS": 397,
+        "REVIEW": 207
+      },
+      "integrity": "ok",
+      "workers": 4,
+      "model_init_seconds": 0.29011266499992416,
+      "wall_seconds": 2.351176121000208,
+      "cpu_seconds": 2.1700876750000004,
+      "peak_rss_mib": 164.6796875,
+      "database_bytes": 536576,
+      "name": "sweep-4"
+    },
+    {
+      "counts": {
+        "stored": 1000
+      },
+      "elapsed_seconds": 1.608598671999971,
+      "stored_per_second": 621.6590983235736,
+      "latency_samples": 1000,
+      "mean_ms": 50.533425880004884,
+      "p50_ms_upper_bucket": 49,
+      "p99_ms_upper_bucket": 82,
+      "p95_ms_upper_bucket": 63,
+      "max_ms": 85.07433600016157,
+      "database_verdicts": {
+        "FAIL": 396,
+        "PASS": 397,
+        "REVIEW": 207
+      },
+      "integrity": "ok",
+      "workers": 8,
+      "model_init_seconds": 0.09295703899988439,
+      "wall_seconds": 1.7138754349998635,
+      "cpu_seconds": 2.0459942680000003,
+      "peak_rss_mib": 164.78125,
+      "database_bytes": 536576,
+      "name": "sweep-8"
+    },
+    {
+      "counts": {
+        "stored": 100000
+      },
+      "elapsed_seconds": 146.65071280899974,
+      "stored_per_second": 681.8923555471674,
+      "latency_samples": 100000,
+      "mean_ms": 5.797101615269672,
+      "p50_ms_upper_bucket": 6,
+      "p99_ms_upper_bucket": 18,
+      "p95_ms_upper_bucket": 8,
+      "max_ms": 550.055446999977,
+      "database_verdicts": {
+        "FAIL": 39744,
+        "PASS": 40029,
+        "REVIEW": 20227
+      },
+      "integrity": "ok",
+      "workers": 1,
+      "model_init_seconds": 0.10929026200028602,
+      "wall_seconds": 146.97549668300007,
+      "cpu_seconds": 122.232339317,
+      "peak_rss_mib": 166.8984375,
+      "database_bytes": 52273152,
+      "name": "full"
+    },
+    {
+      "counts": {
+        "conflict": 100000
+      },
+      "elapsed_seconds": 2.2998369280003317,
+      "stored_per_second": 0.0,
+      "latency_samples": 100000,
+      "mean_ms": 0.0044784553808131025,
+      "p50_ms_upper_bucket": 1,
+      "p99_ms_upper_bucket": 1,
+      "p95_ms_upper_bucket": 1,
+      "max_ms": 0.3610029998526443,
+      "database_verdicts": {
+        "FAIL": 39744,
+        "PASS": 40029,
+        "REVIEW": 20227
+      },
+      "integrity": "ok",
+      "workers": 1,
+      "model_init_seconds": 0.09927530999993905,
+      "wall_seconds": 2.544464909999988,
+      "cpu_seconds": 3.116194578,
+      "peak_rss_mib": 164.78125,
+      "database_bytes": 52273152,
+      "name": "replay"
+    },
+    {
+      "counts": {
+        "stored": 90,
+        "invalid": 10
+      },
+      "elapsed_seconds": 1.75405358099988,
+      "stored_per_second": 51.3097210797269,
+      "latency_samples": 90,
+      "mean_ms": 76.13003420005447,
+      "p50_ms_upper_bucket": 71,
+      "p99_ms_upper_bucket": 157,
+      "p95_ms_upper_bucket": 132,
+      "max_ms": 156.24451800022143,
+      "database_verdicts": {
+        "PASS": 90
+      },
+      "integrity": "ok",
+      "workers": 1,
+      "model_init_seconds": 0.10337079700002505,
+      "wall_seconds": 1.8647409889999835,
+      "cpu_seconds": 2.4318742570000005,
+      "peak_rss_mib": 163.53515625,
+      "database_bytes": 32768,
+      "coordinator_profile": "         2652990 function calls (2644375 primitive calls) in 1.748 seconds\n\n   Ordered by: cumulative time\n   List reduced from 599 to 15 due to restriction <15>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n      900    0.004    0.000    1.834    0.002 /mnt/data/phase6_build/sentinel-ai/src/semantic_engine.py:62(predict_context)\n       90    0.004    0.000    1.759    0.020 /mnt/data/phase6_build/sentinel-ai/src/pipeline.py:24(drain)\n       90    0.001    0.000    1.758    0.020 /usr/lib/python3.13/concurrent/futures/_base.py:428(result)\n      181    0.001    0.000    1.757    0.010 /usr/lib/python3.13/threading.py:327(wait)\n        1    0.000    0.000    1.754    1.754 /mnt/data/phase6_build/sentinel-ai/src/pipeline.py:19(process)\n        1    0.000    0.000    1.753    1.753 /usr/lib/python3.13/concurrent/futures/_base.py:646(__exit__)\n        1    0.000    0.000    1.753    1.753 /usr/lib/python3.13/concurrent/futures/thread.py:220(shutdown)\n        1    0.000    0.000    1.753    1.753 /usr/lib/python3.13/threading.py:1058(join)\n        1    0.000    0.000    1.753    1.753 {method 'join' of '_thread._ThreadHandle' objects}\n        1    0.000    0.000    1.753    1.753 /usr/lib/python3.13/threading.py:1000(_bootstrap)\n       90    0.000    0.000    1.749    0.019 /usr/lib/python3.13/concurrent/futures/thread.py:54(run)\n      900    0.003    0.000    1.617    0.002 /mnt/data/phase6_build/sentinel-ai/src/semantic_engine.py:60(predict)\n       90    0.001    0.000    1.569    0.017 /mnt/data/phase6_build/sentinel-ai/src/pipeline.py:22(work)\n      900    0.013    0.000    1.503    0.002 /mnt/data/phase6_build/sentinel-ai/src/semantic_engine.py:37(scores)\n      900    0.004    0.000    1.493    0.002 /opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_set_output.py:314(wrapped)\n\n\n",
+      "name": "long-mixed"
+    },
+    {
+      "counts": {
+        "stored": 10000
+      },
+      "elapsed_seconds": 14.347413192999738,
+      "stored_per_second": 696.9897545628023,
+      "latency_samples": 10000,
+      "mean_ms": 5.670090774201906,
+      "p50_ms_upper_bucket": 6,
+      "p99_ms_upper_bucket": 16,
+      "p95_ms_upper_bucket": 8,
+      "max_ms": 195.8862129999943,
+      "database_verdicts": {
+        "FAIL": 3953,
+        "PASS": 3977,
+        "REVIEW": 2070
+      },
+      "integrity": "ok",
+      "workers": 1,
+      "model_init_seconds": 0.11265808200005267,
+      "wall_seconds": 14.482921442000134,
+      "cpu_seconds": 12.840574768,
+      "peak_rss_mib": 163.8359375,
+      "database_bytes": 5230592,
+      "name": "stable-fresh-10k"
+    },
+    {
+      "counts": {
+        "duplicate": 10000
+      },
+      "elapsed_seconds": 0.2641916470001888,
+      "stored_per_second": 0.0,
+      "latency_samples": 10000,
+      "mean_ms": 0.004709208199437853,
+      "p50_ms_upper_bucket": 1,
+      "p99_ms_upper_bucket": 1,
+      "p95_ms_upper_bucket": 1,
+      "max_ms": 0.6198219998623244,
+      "database_verdicts": {
+        "FAIL": 3953,
+        "PASS": 3977,
+        "REVIEW": 2070
+      },
+      "integrity": "ok",
+      "workers": 1,
+      "model_init_seconds": 0.09931677299982766,
+      "wall_seconds": 0.37715074299967455,
+      "cpu_seconds": 0.9225989290000012,
+      "peak_rss_mib": 164.4609375,
+      "database_bytes": 5230592,
+      "name": "stable-replay-10k"
+    }
+  ],
+  "selected_workers": 1,
+  "notes": [
+    "Source benchmark_report.py was added during full run; replay therefore correctly rejected 100000 revision conflicts. Full fresh results valid; matching-revision replay verified separately at 10000 records in one process.",
+    "CPU host AMD EPYC 9V74; cgroup quota 4 CPUs; reported logical CPUs 5. Worker sweep overlapped regression testing; repeat for controlled comparison."
+  ]
+}

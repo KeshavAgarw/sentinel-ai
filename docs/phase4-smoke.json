@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "stored": 1000
+  },
+  "elapsed_seconds": 2.0161214229999587,
+  "stored_per_second": 496.0018720063075,
+  "latency_samples": 1000,
+  "mean_ms": 31.94707681100157,
+  "p95_ms_upper_bucket": 37,
+  "max_ms": 59.6028910001678,
+  "database_verdicts": {
+    "FAIL": 396,
+    "PASS": 397,
+    "REVIEW": 207
+  }
+}

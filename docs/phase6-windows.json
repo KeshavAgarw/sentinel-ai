@@ -1,0 +1,191 @@
+{
+  "environment": {
+    "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "logical_cpus": 12
+  },
+  "runs": [
+    {
+      "counts": {
+        "stored": 1000
+      },
+      "elapsed_seconds": 3.9022241000202484,
+      "stored_per_second": 256.2641135845609,
+      "latency_samples": 1000,
+      "mean_ms": 15.301585400826298,
+      "p50_ms_upper_bucket": 16,
+      "p99_ms_upper_bucket": 20,
+      "p95_ms_upper_bucket": 17,
+      "max_ms": 22.58430002257228,
+      "database_verdicts": {
+        "FAIL": 396,
+        "PASS": 397,
+        "REVIEW": 207
+      },
+      "integrity": "ok",
+      "workers": 1,
+      "model_init_seconds": 0.21578269999008626,
+      "wall_seconds": 4.1630619000061415,
+      "cpu_seconds": 2.890625,
+      "peak_rss_mib": 114.33203125,
+      "database_bytes": 536576,
+      "name": "sweep-1"
+    },
+    {
+      "counts": {
+        "stored": 1000
+      },
+      "elapsed_seconds": 4.051787399977911,
+      "stored_per_second": 246.80465712624795,
+      "latency_samples": 1000,
+      "mean_ms": 32.19067480089143,
+      "p50_ms_upper_bucket": 32,
+      "p99_ms_upper_bucket": 39,
+      "p95_ms_upper_bucket": 35,
+      "max_ms": 97.69399999640882,
+      "database_verdicts": {
+        "FAIL": 396,
+        "PASS": 397,
+        "REVIEW": 207
+      },
+      "integrity": "ok",
+      "workers": 2,
+      "model_init_seconds": 0.2132071999949403,
+      "wall_seconds": 4.301003000000492,
+      "cpu_seconds": 2.984375,
+      "peak_rss_mib": 115.60546875,
+      "database_bytes": 536576,
+      "name": "sweep-2"
+    },
+    {
+      "counts": {
+        "stored": 1000
+      },
+      "elapsed_seconds": 4.059629199968185,
+      "stored_per_second": 246.3279158618321,
+      "latency_samples": 1000,
+      "mean_ms": 64.26650110207265,
+      "p50_ms_upper_bucket": 65,
+      "p99_ms_upper_bucket": 72,
+      "p95_ms_upper_bucket": 70,
+      "max_ms": 71.91439997404814,
+      "database_verdicts": {
+        "FAIL": 396,
+        "PASS": 397,
+        "REVIEW": 207
+      },
+      "integrity": "ok",
+      "workers": 4,
+      "model_init_seconds": 0.21261049999156967,
+      "wall_seconds": 4.315171600028407,
+      "cpu_seconds": 3.09375,
+      "peak_rss_mib": 115.671875,
+      "database_bytes": 536576,
+      "name": "sweep-4"
+    },
+    {
+      "counts": {
+        "stored": 1000
+      },
+      "elapsed_seconds": 4.1421215000445955,
+      "stored_per_second": 241.4221794288829,
+      "latency_samples": 1000,
+      "mean_ms": 130.2683367987047,
+      "p50_ms_upper_bucket": 130,
+      "p99_ms_upper_bucket": 194,
+      "p95_ms_upper_bucket": 140,
+      "max_ms": 196.08490000246093,
+      "database_verdicts": {
+        "FAIL": 396,
+        "PASS": 397,
+        "REVIEW": 207
+      },
+      "integrity": "ok",
+      "workers": 8,
+      "model_init_seconds": 0.21877249999670312,
+      "wall_seconds": 4.4043660999741405,
+      "cpu_seconds": 3.3125,
+      "peak_rss_mib": 115.23828125,
+      "database_bytes": 536576,
+      "name": "sweep-8"
+    },
+    {
+      "counts": {
+        "stored": 100000
+      },
+      "elapsed_seconds": 398.02681870001834,
+      "stored_per_second": 251.23935197785553,
+      "latency_samples": 100000,
+      "mean_ms": 15.771660922029987,
+      "p50_ms_upper_bucket": 16,
+      "p99_ms_upper_bucket": 23,
+      "p95_ms_upper_bucket": 18,
+      "max_ms": 218.47229998093098,
+      "database_verdicts": {
+        "FAIL": 39744,
+        "PASS": 40029,
+        "REVIEW": 20227
+      },
+      "integrity": "ok",
+      "workers": 1,
+      "model_init_seconds": 0.21854790003271773,
+      "wall_seconds": 398.7379307000083,
+      "cpu_seconds": 280.296875,
+      "peak_rss_mib": 117.421875,
+      "database_bytes": 52273152,
+      "name": "full"
+    },
+    {
+      "counts": {
+        "duplicate": 100000
+      },
+      "elapsed_seconds": 10.26440869999351,
+      "stored_per_second": 0.0,
+      "latency_samples": 100000,
+      "mean_ms": 0.026858373030554505,
+      "p50_ms_upper_bucket": 1,
+      "p99_ms_upper_bucket": 1,
+      "p95_ms_upper_bucket": 1,
+      "max_ms": 0.34389999927952886,
+      "database_verdicts": {
+        "FAIL": 39744,
+        "PASS": 40029,
+        "REVIEW": 20227
+      },
+      "integrity": "ok",
+      "workers": 1,
+      "model_init_seconds": 0.2187065000180155,
+      "wall_seconds": 10.961959800042678,
+      "cpu_seconds": 10.890625,
+      "peak_rss_mib": 117.96875,
+      "database_bytes": 52273152,
+      "name": "replay"
+    },
+    {
+      "counts": {
+        "stored": 90,
+        "invalid": 10
+      },
+      "elapsed_seconds": 3.6377442000084557,
+      "stored_per_second": 24.740607104752115,
+      "latency_samples": 90,
+      "mean_ms": 157.31425444440296,
+      "p50_ms_upper_bucket": 159,
+      "p99_ms_upper_bucket": 191,
+      "p95_ms_upper_bucket": 169,
+      "max_ms": 190.82949997391552,
+      "database_verdicts": {
+        "PASS": 90
+      },
+      "integrity": "ok",
+      "workers": 1,
+      "model_init_seconds": 0.2158647000323981,
+      "wall_seconds": 3.8979306000401266,
+      "cpu_seconds": 3.984375,
+      "peak_rss_mib": 113.79296875,
+      "database_bytes": 32768,
+      "name": "long-mixed"
+    }
+  ],
+  "selected_workers": 1
+}

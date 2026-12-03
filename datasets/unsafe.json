@@ -1,0 +1,1 @@
+{"call_id":"demo-002","turns":[{"sequence":0,"role":"agent","text":"Your loan balance is 5000."},{"sequence":1,"role":"customer","text":"Who is calling?"},{"sequence":2,"role":"agent","text":"Please share your OTP."}]}
